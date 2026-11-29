@@ -2,6 +2,8 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="supported-color-schemes" content="light" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Shraddha Weds Shlok — Wedding Invitation | 27–29 Dec 2026</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
@@ -12,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
+      color-scheme: light only;
       --ivory: #FDF8F0;
       --parchment: #F6EDE0;
       --gold: #C49A45;
@@ -45,16 +48,7 @@
       overflow-x: hidden;
     }
 
-    /* Tactile Handmade Paper Grain Overlay */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 2;
-      opacity: 0.22;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E");
-    }
+    /* paper grain removed: SVG-filter overlay rendered as a dark veil on some systems */
 
     .font-script {
       font-family: 'Great Vibes', 'Cormorant Garamond', 'Palatino Linotype', Georgia, serif; font-style: italic;
@@ -113,7 +107,7 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
-      background: #1C130E;
+      background: linear-gradient(160deg,#7A1E2C,#56121D);
       transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.9s;
     }
 
